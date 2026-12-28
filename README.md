@@ -24,7 +24,7 @@ Project Files
 
 Live Application
 
-"Click here to open the Titanic Survival Predictor" https://github.com/aasiaazeez123-cmyk/Titanic_Survival_Predictor
+"Click here to open the Titanic Survival Predictor" (https://titanicsurvivalpredictor-d9sncbyyeyyvhn9zyesat4.streamlit.app/)
 
 Project Output
 
